@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+
+:root {
+  
+  --jet-black: #0B0B0D;
+  --charcoal: #161616;
+  --smoke-gray: #A1A1A1;
+  --pure-white: #ffffff;
+  --blaze-orange: #ff6a00;
+  --blaze-orange-hover: #994000;
+  
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: var(--smoke-gray);
+  background-color: var(--jet-black);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100vh;
+}
+
+a {
+  font-weight: 500;
+  color: var(--blaze-orange);
+  text-decoration: inherit;
+}
+a:hover {
+  color: var(--blaze-orange-hover);
+}
+
+html, body {
+  height: 100vh; 
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  color: var(--pure-white);
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 5px;
+  border: 1px solid var(--blaze-orange);
+  padding: 5px;
+  font-size: 5px;
+  font-weight: 300;
+  font-family: inherit;
+  background-color: var(--blaze-orange);
+  cursor: pointer;
+  width: 80%;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: var(--jet-black);
+    background-color: var(--smoke-gray);
+  }
+  a:hover {
+    color: var(--blaze-orange-hover);
+  }
+  button {
+    background-color: var(--blaze-orange);
+  }
+}
+
+
